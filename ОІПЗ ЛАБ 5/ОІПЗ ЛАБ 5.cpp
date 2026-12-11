@@ -48,6 +48,7 @@ int main() {
     setlocale(LC_ALL, "ukrainian");
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
+    cout << "Update for Git lab \n";
 
 
 
